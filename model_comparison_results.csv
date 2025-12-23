@@ -1,0 +1,5 @@
+﻿Model,Accuracy,Precision,Recall,F1-Score,AUC-ROC,False_Negatives,False_Positives,FN_Rate_%
+Logistic Regression,0.8207,0.8108,0.8824,0.8451,0.9016,12,21,11.8
+SVM,0.8478,0.8190,0.9314,0.8716,0.9107,7,21,6.9
+kNN,0.8370,0.8273,0.8922,0.8585,0.8710,11,19,10.8
+Decision Tree,0.7935,0.8137,0.8137,0.8137,0.8285,19,19,18.6
